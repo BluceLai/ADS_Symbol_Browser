@@ -33,19 +33,6 @@ dotnet run --project .\AdsSymbolBrowser\AdsSymbolBrowser.csproj
 
 The machine running the app must have access to a TwinCAT ADS router/runtime or a configured ADS route to the remote target.
 
-## GitHub
-
-Target repository:
+## Repository
 
 https://github.com/BluceLai/ADS_Symbol_Browser.git
-
-Git is not available on this machine's PATH right now. After installing Git, link and push this workspace with:
-
-```powershell
-git init
-git remote add origin https://github.com/BluceLai/ADS_Symbol_Browser.git
-git add .
-git commit -m "Initial ADS symbol browser WPF app"
-git branch -M main
-git push -u origin main
-```
